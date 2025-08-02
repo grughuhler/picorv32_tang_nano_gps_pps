@@ -1,0 +1,32 @@
+                      PicoRV32 SoC GPS-PPS
+                         Grug Huhler
+
+This repository contains the version of the PicoRV32 Mini-SoC decribed
+in YouTube video: https://youtu.be/dAa5hcjiqz0
+
+It supports a GPS pulse-per-second signal controlling the frequency of
+counter that can be precisely controlled as descrobed in another
+YouTube video: https://youtu.be/IIL5N2uNmXY?si=uKxzy5hI_RL0J8D6
+
+The Mini-SoC runs on the Tang Nano 9K and 20K FPGA development boards and
+uses the Gowin tool chain.  You will find Gowin project files for both
+the 9K and the 20K.
+
+There is also software in the c_code directory that must be compiled.
+This is documented in README files in the more maintained github repo:
+
+https://github.com/grughuhler/picorv32_tang_nano_unified
+
+I don't want to repeat that material here.
+
+But you can also look at c_code/README here.
+
+Also check out other Grug Huhler YouTube videos regarding the Tang Nano
+FPGA boards.
+
+Some info for this version of the Mini-SoC:
+
+   9K pins:  pps_in: 53, pps_pulse_out: 63, event_in: 42
+   20k pins: pps_in: 75, pps_pulse_out: 73, event_in: 77
+   9k clocks: clk_pps: 60 MHz, Fcount: 50 MHz
+   20k clocks: clk_pps: 120 MHz, Fcount: 100 MHz
